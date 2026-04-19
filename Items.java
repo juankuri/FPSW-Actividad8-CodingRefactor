@@ -32,7 +32,7 @@ class Items {
             for (int i = 0; i < items.size(); i++) {
 
                 Data p = (Data) items.get(i);
-                if (var.equals(p.n)) {
+                if (var.equals(p.name)) {
                     // t1 = true;
 
                     p.print();
@@ -58,7 +58,7 @@ class Items {
             for (int i = 0; i < items.size(); i++) {
                 Data p = (Data) items.get(i);
 
-                if (var.equals(p.n)) {
+                if (var.equals(p.name)) {
                     // TODO: useless and redundant variables, replace for: else {};
                     // t3 = true;
                     items.remove(i);
@@ -85,7 +85,8 @@ class Items {
                 Data p = (Data) items.get(i);
 
                 JOptionPane.showMessageDialog(null,
-                        " Record No:" + (i + 1) + "\n\nName: " + p.n + "\n Address: " + p.a + "\n phone no: " + p.pNum);
+                        " Record No:" + (i + 1) + "\n\nName: " + p.name + "\n Address: " + p.address + "\n phone no: "
+                                + p.phoneNumber);
 
             }
     }
@@ -98,16 +99,16 @@ class Items {
             for (int i = 0; i < items.size(); i++) {
                 Data p = (Data) items.get(i);
 
-                if (var.equals(p.n)) {
+                if (var.equals(p.name)) {
                     // t2 = true;
                     p.print();
 
                     items.remove(i);
 
                     // todo: really modify objetc, not just delete and create new one
-                    String name = JOptionPane.showInputDialog("Enter new Name Last one is : " + p.n);
-                    String add = JOptionPane.showInputDialog("Enter new address Last one is : " + p.a);
-                    String pNum = JOptionPane.showInputDialog("Enter new phone no. last one is : " + p.pNum);
+                    String name = JOptionPane.showInputDialog("Enter new Name Last one is : " + p.name);
+                    String add = JOptionPane.showInputDialog("Enter new address Last one is : " + p.address);
+                    String pNum = JOptionPane.showInputDialog("Enter new phone no. last one is : " + p.phoneNumber);
 
                     Data p1 = new Data(name, add, pNum);
                     items.add(p1);
